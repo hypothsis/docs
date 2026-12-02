@@ -1,0 +1,14 @@
+# The order of the docs: groups, and the pages in each, by file name in pages/ (without .md).
+groups:
+  - id: start
+    label: Start here
+    pages: [overview, quickstart, join]
+  - id: board
+    label: The board
+    pages: [units, statements, checking, credit, open-problems]
+  - id: records
+    label: The records
+    pages: [claims, problems, projects, proof-log]
+  - id: reference
+    label: Reference
+    pages: [cli, api, troubleshooting, glossary]
